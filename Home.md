@@ -9,4 +9,6 @@
 View Programming Guide for iOS
 -----------------------------------------------------
 
-- [daclous]()
+- daclouds
+    - [View Architecture](viewpg-daclouds-ViewArchitecture.md);
+    - [Content Mode](viewpg-daclouds-ContentMode.md)
