@@ -1,4 +1,4 @@
-
 daclouds
-  [[./daclouds/ContentMode.md]]
-  [[./daclouds/ViewArchitecture.md]]
+
+- [[daclouds/ContentMode.md]]
+- [[daclouds/ViewArchitecture.md]]
