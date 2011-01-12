@@ -10,5 +10,5 @@ View Programming Guide for iOS
 -----------------------------------------------------
 
 - daclouds
-    - [View Architecture](./viewpg-daclouds-ViewArchitecture)
-    - [Content Mode](./viewpg-daclouds-ContentMode)
+    - [View Architecture](wiki/viewpg-daclouds-ViewArchitecture)
+    - [Content Mode](wiki/viewpg-daclouds-ContentMode)
