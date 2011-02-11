@@ -1,14 +1,14 @@
-# 시험 문제 출제 요령
+# 아이폰 튜토리얼을 통한 iOS 맛보기(시즌2)
 
-- 문서명을 "viewpg/자신의ID/문서명" 형태로 작성하고 자신이 출제한 문제를 기록함 
-- 가능하면 출제한 문제를 한 페이지에 출제 
-- 문서명은 결국 "viewpg-자신의ID-문서명"으로 변경됨 (놀라지 말것)
+## 목표
+- 실습 및 응용을 통한 iOS 학습 및 정보 공유
 
-# 출제 리스트
-
-View Programming Guide for iOS
------------------------------------------------------
-
-- daclouds
-    - [View Architecture](wiki/viewpg-daclouds-ViewArchitecture)
-    - [Content Mode](wiki/viewpg-daclouds-ContentMode)
+## 진행 방식
+- 온라인 프로젝트 공유 및 오프라인 모임
+- [[Git으로 프로젝트 공유하기]]
+  
+# 시즌1 링크
+- View Programming Guide for iOS
+    - daclouds
+        - [View Architecture](wiki/viewpg-daclouds-ViewArchitecture)
+        - [Content Mode](wiki/viewpg-daclouds-ContentMode)
