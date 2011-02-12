@@ -10,7 +10,7 @@
 ## 시즌2
 
 ### 02/12
-    - [[Objective-C 사전탐방(과제宥)]]
+- [[Objective-C 사전탐방(과제宥)]]
 
 # 시즌1 링크
 - View Programming Guide for iOS
