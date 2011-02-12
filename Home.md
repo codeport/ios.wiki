@@ -6,7 +6,12 @@
 ## 진행 방식
 - 온라인 프로젝트 공유 및 오프라인 모임
 - [[Git으로 프로젝트 공유하기]]
-  
+
+## 시즌2
+
+### 02/12
+    - [[Objective-C 사전탐방(과제宥)]]
+
 # 시즌1 링크
 - View Programming Guide for iOS
     - daclouds
