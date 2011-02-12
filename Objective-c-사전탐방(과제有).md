@@ -17,3 +17,6 @@
 	6. 객체의 release
 	7. static in C / Java
 	8. enum 사용하기
+	9. delegate pattern
+		- ViewController를 modal로 띄울 때 closing을 부모에게 delegate함
+		- TabBarControllerSample 참고
