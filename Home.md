@@ -9,10 +9,17 @@
 
 ## 시즌2
 
-### 02/12
+### 1차 모임: 02/12
+- 3장: Light the Candle
 - [[Objective-C 사전탐방(과제宥)]]
 
-# 시즌1 링크
+### 2차 모임: 02/26
+- 4장 MVC: 02/19까지 제출
+- 5장 변동사항 감시하기: 02/26까지 제출
+
+
+
+## 시즌1 (deprecated)
 - View Programming Guide for iOS
     - daclouds
         - [View Architecture](wiki/viewpg-daclouds-ViewArchitecture)
