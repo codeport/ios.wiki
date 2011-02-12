@@ -1,7 +1,7 @@
 오브젝티브 C 탐방 과제
 ----------------------
 
-- Objective-C 관련 내용 ^[주제를 나누어 조사하고 github wiki에 공유하자. 최대한 이해가 쉽게 예제를 포함하여 올린다.]
+- Objective-C 관련 내용
 	
 	1. @property, @synthesize *p78 - **변정훈**
 	2. @dynamic? *p80 - **변정훈**
