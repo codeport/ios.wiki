@@ -1,22 +1,34 @@
-오브젝티브 C 탐방 과제
+진행 요령
+----------------------
+    1. 주제 목록 1~8번 중 조사할 내용을 찜(주제 옆에 이름을 기록)하고
+    2. 해당 주제를 설명하는 페이지 링크를 목록 밑에 작성 (쇠사슬 모양의 아이콘 사용) 
+    3. 목록 밑 링크를 클릭하면 해당하는 새 페이지가 나옴. 조사한 내용 기록
+
+주제 목록
 ----------------------
 
-- Objective-C 관련 내용
-	
-	1. @property, @synthesize *p78 - **변정훈**
-	2. @dynamic? *p80 - **변정훈**
-		- 접근자 메서드가 runtmime에 제공
-		- 서브 클래싱에 사용. 왜?
-	3. @class, #import *p76  - **석종일**
-		- @class를 써야하는 이유. 문제 사례 공유
-		- best practice?
-		- \#import vs #include
-	4. private method in Obj-C? 
-		- category
-	5. method overloading in Obj-C
-	6. 객체의 release
-	7. static in C / Java
-	8. enum 사용하기
-	9. delegate pattern
-		- ViewController를 modal로 띄울 때 closing을 부모에게 delegate함
-		- TabBarControllerSample 참고
+    1. @property, @synthesize *p78 - **변정훈**
+    2. @dynamic? *p80 - **변정훈**
+        - 접근자 메서드가 runtmime에 제공
+        - 서브 클래싱에 사용. 왜?
+    3. @class, #import *p76  - **석종일**
+        - @class를 써야하는 이유. 문제 사례 공유
+        - best practice?
+        - \#import vs #include
+    4. private method in Obj-C? 
+        - category
+        - @private
+        - method overloading in Obj-C
+    5. 객체의 release 요령
+        - autorelease(optional)
+    6. global variable
+        - C에서의 global variable
+        - static in C(Java와의 차이)
+        - extern
+    7. #define, typedef
+        - enum 사용하기
+    8. 구조체
+        - CGPoint, CGSize
+    9. delegate pattern
+        - ViewController를 modal로 띄울 때 closing을 부모에게 delegate함
+        - TabBarControllerSample 참고
