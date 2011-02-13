@@ -28,7 +28,10 @@
         - extern
     7. \#define, typedef
         - enum 사용하기
+        - NSInteger, NSUInteger
     8. 구조체
+        - 구조체의 변수 할당(복사)
+        - 구조체에 대한 멤버 접근법
         - CGPoint, CGSize
     9. delegate pattern
         - ViewController를 modal로 띄울 때 closing을 부모에게 delegate함
