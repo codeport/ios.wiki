@@ -25,7 +25,7 @@
         - C에서의 global variable
         - static in C(Java와의 차이)
         - extern
-    7. #define, typedef
+    7. \#define, typedef
         - enum 사용하기
     8. 구조체
         - CGPoint, CGSize
