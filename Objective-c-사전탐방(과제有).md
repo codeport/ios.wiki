@@ -11,10 +11,11 @@
 ----------------------
 - 주제를 선택하고 조사한 내용을 공유합니다.
     1. @property, @synthesize *p78 - **변정훈**
+        - [블로그에 정리했습니다.](http://blog.outsider.ne.kr/604)
     2. @dynamic? *p80 - **변정훈**
         - 접근자 메서드가 runtmime에 제공
         - 서브 클래싱에 사용. 왜?
-        - [[링크는 이런 식으로...]]
+        - [블로그에 정리했습니다.](http://blog.outsider.ne.kr/604)
     3. @class, #import *p76  - **석종일**
         - @class를 써야하는 이유. 문제 사례 공유
         - best practice?
