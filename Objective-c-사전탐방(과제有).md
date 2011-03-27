@@ -42,3 +42,8 @@
         - AppDelegate 등의 delegate 클래스는 UIApplicationDelegate를 구현 
         - TabBarControllerSample 참고
             - ViewController를 modal로 띄울 때 closing을 부모에게 delegate함
+    10. unit test
+        - 링크로 대신함
+        - 애플 공식 개발 문서: [Unit Testing Applications](http://developer.apple.com/library/ios/#documentation/Xcode/Conceptual/iphone_development/135-Unit_Testing_Applications/unit_testing_applications.html) 
+        - 번역: [iPhone에서 Unit Test 하기](http://ecolemodev.springnote.com/pages/4553721)
+        
