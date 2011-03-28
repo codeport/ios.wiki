@@ -20,6 +20,7 @@
         - @class를 써야하는 이유. 문제 사례 공유
         - best practice?
         - \#import vs #include
+        - [블로그에 정리했습니다.](http://daclouds.blog.me/123638555)
     4. private method in Obj-C? - **장태준**
         - category
         - @private
