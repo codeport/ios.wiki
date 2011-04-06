@@ -1,0 +1,1 @@
+- [Table View Programming Guide for iOS - Creating and Configuring a Table View](http://developer.apple.com/library/ios/#documentation/userexperience/conceptual/TableView_iPhone/CreateConfigureTableView/CreateConfigureTableView.html#//apple_ref/doc/uid/TP40007451-CH6-SW10) : Optional Table-View Configurations 챕터 참조
