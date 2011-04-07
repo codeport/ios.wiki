@@ -10,24 +10,30 @@
 
 ## 모임 현황
 
-### 1차 모임
+### [1차 모임](#s02e01)
 - 오프라인 모임: 2/12
 - 3장: Light the Candle
 - [[Objective-C 사전탐방(과제有)]]
 
-### 2차 모임
+### [2차 모임](#s02e02)
 - 오프라인 모임: 03/05
 - 4장 MVC: 02/19까지 제출
 - 5장 변동사항 감시하기: 02/26까지 제출
 
-### 3차 모임
+### [3차 모임](#s02e03)
 - 오프라인 모임: 03/19
 - 6장, 8장: 테이블 뷰 및 테이블 셀 커스터마이징
 - [[3차 모임 진행 내용]]
 
-### 4차 모임 
-- 오프라인 모임: 03/26, 04/03(일?)
-- 7장: 네비게이션, (+ 탭 바 컨트롤러)
+### [4차 모임](#s02e04)
+- 오프라인 모임: 04/09
+- 7장: 네비게이션 + 탭 바 컨트롤러를 이용해 다음 예제 진행
+    - 다음의 내용으로 기존 실습 커스터 마이징 
+        1. [[section header 표시하기 ]] - *조사한 내용, 링크 등을 연결된 wiki페이지에 채워주세요*
+        1. [[테이블 헤더 추가하기]] - *조사한 내용, 링크 등을 연결된 wiki페이지에 채워주세요*
+    - 7장  Navigation Controller + TabBarController
+        - Tab Bar Controller의 항목을 시작하면, Navigation 시작
+        - [ViewControllerPG 참고](http://developer.apple.com/library/ios/#featuredarticles/ViewControllerPGforiPhoneOS/Introduction/Introduction.html)
 
 ## 시즌1 (deprecated)
 - View Programming Guide for iOS
