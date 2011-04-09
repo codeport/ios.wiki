@@ -34,6 +34,8 @@
     - 7장  Navigation Controller + TabBarController
         - Tab Bar Controller의 항목을 시작하면, Navigation 시작
         - [ViewControllerPG 참고](http://developer.apple.com/library/ios/#featuredarticles/ViewControllerPGforiPhoneOS/Introduction/Introduction.html)
+- [[4차 모임 진행 내용-01]]
+- [[4차 모임 진행 내용-02]]
 
 ## 시즌1 (deprecated)
 - View Programming Guide for iOS
