@@ -36,6 +36,22 @@
         - [ViewControllerPG 참고](http://developer.apple.com/library/ios/#featuredarticles/ViewControllerPGforiPhoneOS/Introduction/Introduction.html)
 - [[4차 모임 진행 내용-01]]
 - [[4차 모임 진행 내용-02]]
+- **[TODO]**
+    - 4차 모임 복습
+        - 오프라인 실습 내용:
+            - Window-Based 템플릿으로 시작해 
+              Navigation 만들어보기
+        - ViewController의 기능 활용해 보기
+            1. orientation
+            2. edit mode
+    - 다음 모임 진행 내용: 
+        - ViewControllerPG
+            1. TabBar Controller
+            2. Modal View Controller        
+    - 앱 제작 준비
+        - 다다음 모임에서 진행 예정
+        - 2인 1조 혹은 개인 제작
+    - 사전 탐방 과제
 
 ## 시즌1 (deprecated)
 - View Programming Guide for iOS
