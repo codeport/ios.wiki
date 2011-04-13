@@ -47,4 +47,7 @@
         - 링크로 대신함
         - 애플 공식 개발 문서: [Unit Testing Applications](http://developer.apple.com/library/ios/#documentation/Xcode/Conceptual/iphone_development/135-Unit_Testing_Applications/unit_testing_applications.html) 
         - 번역: [iPhone에서 Unit Test 하기](http://ecolemodev.springnote.com/pages/4553721)
+    11. debug
+        - 디버거 사용법을 정리할 예정
+        - 간단한 디버깅 예 [블로그에 정리했습니다.](http://daclouds.blog.me/126129049)
         
