@@ -55,6 +55,33 @@
     - 사전 탐방 과제
 ```
 
+### 5차모임
+- 오프라인 모임: 04/23
+- 4차 모임 복습
+    - 오프라인 실습 내용:
+        - Window-Based 템플릿으로 시작해 Navigation 만들어보기
+        - ViewController의 기능 활용해 보기
+            1. orientation
+            2. edit mode
+- 5차 모임 진행 내용: 
+    - ViewControllerPG
+        1. TabBar Controller
+        2. Modal View Controller 
+    - 앱 제작 준비
+        - 6차 모임에서 진행 예정
+        - 개별 or 2인 1조 혹은 개인 제작
+    - 사전 탐방 과제(!)
+
+### 6차모임
+- 오프라인 모임: 05/14
+- 기본적인 view 및 view controller를 이용한 개인 프로젝트 공유
+    - 학습을 위한 목적이므로, 다른 사람들의 학습에 도움이 되도록 발표 구성
+    - 예) 시행 착오, 구현 내용 분석, 좋은 자료 소개 등...
+- 발표 방식: 
+    - 전원이 14일까지 준비한 후. 현장에서 추첨에 의해 발표 순서 결정
+- 기간:
+    - 5/14, 5/21 (2회에 걸쳐 발표)
+
 ## 시즌1 (deprecated)
 - View Programming Guide for iOS
     - daclouds
