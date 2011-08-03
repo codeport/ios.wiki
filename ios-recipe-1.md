@@ -3,7 +3,6 @@ Recipe 1 :  Add a Basic Splash Screen Transition
 
 Splash Screen Transition : a fade between the default image and initail UI.
 
-Solution
 --------
 
 * PRPSplashScreen : UIViewController 
@@ -21,6 +20,8 @@ Solution
 </code>
 </pre>
 
+--------
+
 * PRPSplashScreenDelegate 
     - @protocol
     - PRPSplashScreen의 delegate(위임)이다. 
@@ -37,6 +38,8 @@ Solution
 @end
 </code></pre>
 
+--------
+
 * PRPSplashScreen -loadView
     - PRPSplashScreen의 -loadView 메소드에서 UIImageView을 만들어서 PRPSplashScreen.view으로 등록한다. 
 
@@ -51,6 +54,8 @@ Solution
 }
 </code></pre>
 
+--------
+
 * PRPSplashScreen -splashImage
 
 <pre><code>
@@ -61,6 +66,8 @@ Solution
     return splashImage;
 }
 </code></pre>
+
+--------
 
 * Setting up the splash screen
     - application의 root view controller의 modal view controller으로 PRPSplashScreen을 등록하면 된다.
@@ -79,6 +86,8 @@ Solution
 }
 </code></pre>
 
+--------
+
 * Begin the transition
     - PRPSplashScreen은 UIViewController이기 때문에, 기본적인 UIViewController 메세지(-viewDidAppear ...)를 전달 받는다. 
     - splashScreenDidAppear의 selector을 만들어서,
@@ -89,6 +98,7 @@ Solution
             - UIKit이 viewDidAppear을 종료한 후에 처리하기 위해서? 
 
 <pre><code>
+
 
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
@@ -102,6 +112,7 @@ Solution
 
 </pre></code>
 
+--------
 
 * PRPSplashScreen -hide
     - -dismissModalViewControllerAnimated: 사용. 
@@ -120,6 +131,8 @@ Solution
 
 </code></pre>
 
+--------
+
 * PRPSplashScreenDelegate의 구현을 AppDelegate_iPhone,AppDelegate_iPad에서 한다. 
     - transition이 끝나면(-viewDidDisappear: -> -splashScreenDidDisappear:) splashScreen을 제거하기 위해서. (그래서 @optional?)
 
@@ -131,6 +144,8 @@ self.splashScreen = nil;
 }
 
 </code></pre>
+
+--------
 
 * For both of portrait and landscape modes.
     - UIViewController는 autorotation 기능이 있다. 
@@ -145,8 +160,7 @@ self.splashScreen = nil;
 
 </code></pre>
     
-
-
+--------
 
 * IPad에 다른 splash image 
     - portrait,landscape 의 이미지를 제공할수 있고,UIKit이 알아서 맞는 이미지를 찾는다.
@@ -167,3 +181,6 @@ self.splashScreen = nil;
     return YES;
 }
 </code></pre>
+
+--------
+
