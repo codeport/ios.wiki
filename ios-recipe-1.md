@@ -30,6 +30,8 @@ Splash Screen Transition : a fade between the default image and initail UI.
     - @optional 으로 이 protocal을 구현이 모든 methods을 다 구현할 필요 없게 했다. (왜?)
 
 <pre><code>
+@class PRPSplashScreen;
+
 @protocol PRPSplashScreenDelegate <NSObject>
 @optional
 - (void)splashScreenDidAppear:(PRPSplashScreen *)splashScreen;
@@ -74,6 +76,17 @@ Splash Screen Transition : a fade between the default image and initail UI.
     - PRPSplashScreen object은 XIB에 등록해서 연결한다. 
 
 <pre><code>
+// in AppDelegate_iPhone.h
+...
+#import "PRPSplashScreen.h"
+
+...
+@property (nonatomic, retain) IBOutlet PRPSplashScreen *splashScreen;
+
+</code></pre>
+<pre><code>
+// in AppDelegate_iPhone.m
+
 - (BOOL)application:(UIApplication *)application
         didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     [self.window addSubview:self.navController.view];
@@ -119,7 +132,7 @@ Splash Screen Transition : a fade between the default image and initail UI.
 
     - -dismissModalViewControllerAnimated: 사용. 
     - UIStatusBar에 대한 처리 
-        - Info.plist에 UIStatusshowsStatusBarOnDismissal을 YES으로 설정.
+        - Info.plist에 (Status bar initaily hidden..) UIStatusshowsStatusBarOnDismissal을 YES으로 설정.
 
 <pre><code>
 
