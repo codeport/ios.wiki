@@ -114,7 +114,9 @@ Splash Screen Transition : a fade between the default image and initail UI.
 
 --------
 
-* PRPSplashScreen hide method
+
+* PRPSplashScreen -hide method
+
     - -dismissModalViewControllerAnimated: 사용. 
     - UIStatusBar에 대한 처리 
         - Info.plist에 UIStatusshowsStatusBarOnDismissal을 YES으로 설정.
