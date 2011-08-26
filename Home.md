@@ -12,7 +12,7 @@
 ### 1차 모임
 - 오프라인 모임: 8/6
 - [[ios-recipe-1]]
-- [[run loop]
+- [[run loop]]
 
 
 
