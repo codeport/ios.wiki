@@ -17,6 +17,7 @@
 ### 2차 모임
 - 오프라인 모임: 8/27
 - [[github-login-1]]
+- [[Working_with_Directories_Files_in_IOS]]
 
 ----
 
