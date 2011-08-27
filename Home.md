@@ -19,6 +19,11 @@
 - [[github-login-1]]
 - [[Working_with_Directories_Files_in_IOS]]
 
+#### 숙제
+* Run loop 조사하기
+    - 메인 쓰레드와 UI쓰레드
+    - performSelector
+ 
 ----
 
 [[지난줄거리]]
