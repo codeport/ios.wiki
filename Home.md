@@ -19,6 +19,10 @@
 - [[github-login-1]]
 - [[Working_with_Directories_Files_in_IOS]]
 
+### 3차 모임
+- 오프라인 모임: 9/13
+- [[ios-recipe-16]]
+
 #### 숙제
 * Run loop 조사하기
     - 메인 쓰레드와 UI쓰레드
