@@ -7,7 +7,7 @@ git config --global user.email i015005@gmail.com
 # Clone codeport/ios repository 
 # nephilim은 특정 사용자 id
 cd my_dir
-git clone https://nephilim@github.com/codeport/ios.git laodan-study
+git clone https://nephilim@github.com/codkkkkkeport/ios.git laodan-study
 cd laodan-study
 mkdir nephilim
 cd nephilim
